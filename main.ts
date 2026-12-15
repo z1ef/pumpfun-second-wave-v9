@@ -38,7 +38,7 @@ const R_MIN_PX = 2.0;
 const R_NO_SELL = 6;
 const R_MIN_REAL = 4_000_000_000n;
 const R_MIN_BUYERS = 3;
-const R_STAKE = 2_000_000_000n;
+const R_STAKE = 2_500_000_000n;
 const R_FIRST = 300_000_000n;
 const R_TP1 = 0.2;
 const R_STOP = 0.05;
@@ -47,7 +47,10 @@ const R_TRAIL_ARM = 0.2;
 const R_MAX_HOLD = 160;
 
 // Breadth tier: same shape, lower bar, quarter stake, capped concurrency.
-const B_ENABLED = true;
+// Measured on dev it bleeds: the lower bar admits launches whose demand
+// proof is too weak to cover fees, so it stays off unless a stress run
+// says otherwise.
+const B_ENABLED = false;
 const B_MAX_AGE = 300;
 const B_MIN_PX = 1.5;
 const B_NO_SELL = 4;
